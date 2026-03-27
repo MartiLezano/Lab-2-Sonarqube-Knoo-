@@ -1,0 +1,6 @@
+projectKey=knoo
+serverUrl=http://localhost:9000
+serverVersion=26.3.0.120487
+dashboardUrl=http://localhost:9000/dashboard?id=knoo
+ceTaskId=a863ac59-b6cf-4532-aca1-d86e329d5790
+ceTaskUrl=http://localhost:9000/api/ce/task?id=a863ac59-b6cf-4532-aca1-d86e329d5790
